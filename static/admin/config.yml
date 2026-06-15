@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: your-org-or-user/timmy-secret-project
+  repo: creaoy/timmy-secret-project
   branch: main
 
 media_folder: "static/uploads"
