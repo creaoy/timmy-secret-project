@@ -1,0 +1,25 @@
+{{ define "main" }}
+<section class="hero">
+  <p class="eyebrow">Hugo + GitHub + Cloudflare Pages</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Description }}</p>
+  <div class="actions">
+    <a class="button" href="/articles/">Read Articles</a>
+  </div>
+</section>
+
+<section class="grid">
+  <article class="card">
+    <h2>Landing-first</h2>
+    <p>Start with a clear homepage before piling on app complexity.</p>
+  </article>
+  <article class="card">
+    <h2>Content-ready</h2>
+    <p>Articles are plain Markdown files, easy to version and review.</p>
+  </article>
+  <article class="card">
+    <h2>Deployable</h2>
+    <p>Static output works cleanly with Cloudflare Pages previews.</p>
+  </article>
+</section>
+{{ end }}

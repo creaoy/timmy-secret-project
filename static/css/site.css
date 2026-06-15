@@ -1,0 +1,139 @@
+:root {
+  --bg: #f5f1e8;
+  --panel: #fffaf2;
+  --ink: #1d1b18;
+  --muted: #5d564a;
+  --accent: #c95b2d;
+  --border: #e2d5c0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top right, #f7d8b7 0, transparent 28%),
+    linear-gradient(180deg, #f7f1e4 0%, var(--bg) 100%);
+}
+
+a {
+  color: inherit;
+}
+
+.wrap {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 250, 242, 0.78);
+  backdrop-filter: blur(10px);
+}
+
+.site-header .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+}
+
+.brand {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--muted);
+}
+
+.hero {
+  padding: 72px 0 28px;
+}
+
+.eyebrow,
+.meta {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+}
+
+.hero h1,
+.section-head h1,
+.article h1 {
+  font-size: clamp(2.5rem, 7vw, 4.8rem);
+  line-height: 0.95;
+  margin: 10px 0 16px;
+}
+
+.lead {
+  font-size: 1.2rem;
+  max-width: 42rem;
+  color: var(--muted);
+}
+
+.actions {
+  margin-top: 28px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 18px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 24px 0 56px;
+}
+
+.card,
+.list-item {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--panel);
+}
+
+.section-head {
+  padding: 48px 0 20px;
+}
+
+.list {
+  display: grid;
+  gap: 14px;
+  padding-bottom: 48px;
+}
+
+.prose {
+  max-width: 48rem;
+}
+
+.article {
+  padding: 48px 0 64px;
+}
+
+@media (max-width: 700px) {
+  .site-header .wrap {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}

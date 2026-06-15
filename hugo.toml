@@ -1,0 +1,27 @@
+baseURL = "https://timmy-secret-project.pages.dev/"
+languageCode = "en-us"
+title = "Timmy Secret Project"
+
+[params]
+  tagline = "Fast landing pages and article publishing with Hugo."
+  description = "A minimal Hugo setup for landing pages, articles, and public previews."
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+
+  [[menus.main]]
+    name = "Articles"
+    pageRef = "/articles"
+    weight = 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
